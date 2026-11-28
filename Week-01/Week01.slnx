@@ -2,4 +2,7 @@
   <Folder Name="/01-CSharp-Fundamentals/">
     <Project Path="01-CSharp-Fundamentals/SmartCalculator/SmartCalculator.csproj" />
   </Folder>
+  <Folder Name="/02-Object-Oriented/">
+    <Project Path="02-Object-Oriented/NotificationEngine/NotificationEngine.csproj" />
+  </Folder>
 </Solution>
