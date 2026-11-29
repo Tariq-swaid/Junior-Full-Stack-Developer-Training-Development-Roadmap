@@ -5,4 +5,7 @@
   <Folder Name="/02-Object-Oriented/">
     <Project Path="02-Object-Oriented/NotificationEngine/NotificationEngine.csproj" />
   </Folder>
+  <Folder Name="/03-Collections-LINQ-Exceptions/">
+    <Project Path="03-Collections-LINQ-Exceptions/OrderAnalyticsEngine/OrderAnalyticsEngine.csproj" />
+  </Folder>
 </Solution>
