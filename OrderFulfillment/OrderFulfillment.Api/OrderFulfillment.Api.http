@@ -1,0 +1,10 @@
+@OrderFulfillment.Api_HostAddress = http://localhost:5257
+GET {{OrderFulfillment.Api_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+GET {{OrderFulfillment.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
