@@ -2,6 +2,7 @@
 using OrderFulfillment.Api.Data;
 using OrderFulfillment.Api.Data.Entities;
 using OrderFulfillment.Api.DTOs;
+using OrderFulfillment.Api.Exceptions;
 
 namespace OrderFulfillment.Api.Services
 {
@@ -12,7 +13,7 @@ namespace OrderFulfillment.Api.Services
         {
             
             var category = await _context.Categories.FindAsync(dto.CategoryId) ??
-                throw new KeyNotFoundException($"Category with ID {dto.CategoryId} not found.");
+                throw new NotFoundException($"Category with ID {dto.CategoryId} not found.");
             var product = new Product
             {
                 CategoryId = dto.CategoryId,
@@ -45,7 +46,7 @@ namespace OrderFulfillment.Api.Services
           var product = await _context.Products.FindAsync(id);
             if (product is null)
             {
-                return false;
+                throw new NotFoundException($"Product with id \"{id}\" not found.");
             }
             _context.Products.Remove(product);
             await _context.SaveChangesAsync();
@@ -115,14 +116,14 @@ namespace OrderFulfillment.Api.Services
 
             if (product is null)
             {
-                return false;
+                throw new NotFoundException($"Product with id \"{id}\" not found.");
             }
 
             var categoryExists = await _context.Categories.AnyAsync(c=>c.CategoryId == dto.CategoryId);
 
             if (!categoryExists)
             
-                throw new KeyNotFoundException($"Category with ID {dto.CategoryId} not found.");
+                throw new NotFoundException($"Category with ID {dto.CategoryId} not found.");
 
 
                 product.CategoryId = dto.CategoryId;

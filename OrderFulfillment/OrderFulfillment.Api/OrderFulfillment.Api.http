@@ -1,10 +1,327 @@
-@OrderFulfillment.Api_HostAddress = http://localhost:5257
-GET {{OrderFulfillment.Api_HostAddress}}/api/products
-Accept: application/json
+@host = https://localhost:7001
+@token = PASTE_JWT_TOKEN_HERE
 
-###
+# =====================================================================
+# 1. AUTHENTICATION & AUTHORIZATION (/api/auth)
+# تسجيل الدخول، إنشاء حساب جديد، والتحقق من حماية المسارات والصلاحيات
+# =====================================================================
 
-GET {{OrderFulfillment.Api_HostAddress}}/weatherforecast/
-Accept: application/json
+### [Auth - Login Success] تسجيل دخول بحساب Seeded Admin وإرجاع JWT Token (200 OK)
+POST {{host}}/api/auth/login
+Content-Type: application/json
 
-###
+{
+  "email": "admin@orderfulfillment.local",
+  "password": "Admin@123"
+}
+
+### [Auth - Login Invalid Password] محاولة دخول بكلمة مرور خاطئة (401 Unauthorized)
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@orderfulfillment.local",
+  "password": "WrongPassword@123"
+}
+
+### [Auth - Register Success] إنشاء مستخدم جديد بدور افتراضي وتشفير كلمة المرور (201 Created)
+POST {{host}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Order Coordinator",
+  "email": "coordinator@orderfulfillment.local",
+  "password": "Staff@123"
+}
+
+### [Auth - Register Duplicate Email] محاولة تسجيل بريد إلكتروني مسجل مسبقاً (409 Conflict)
+POST {{host}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Duplicate Coordinator",
+  "email": "coordinator@orderfulfillment.local",
+  "password": "Staff@123"
+}
+
+### [Auth - Missing Token] طلب محمي بدون Authorization Header (401 Unauthorized)
+GET {{host}}/api/orders
+
+### [Auth - Role Check] طلب عملية مخصصة لـ Admin بتوكن مستخدم غير Admin (403 Forbidden)
+# استبدل @token بتوكن الحساب العادي (Staff) ثم جرّب إنشاء تصنيف أو منتج
+POST {{host}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Electronics",
+  "description": "Devices and accessories"
+}
+
+### =====================================================================
+# 2. CATEGORIES (/api/categories)
+# إدارة تصنيفات المنتجات (قراءة، إنشاء، تعديل، حذف، وحالات الفشل)
+# =====================================================================
+
+### [Categories - Get All] جلب جميع التصنيفات (200 OK)
+GET {{host}}/api/categories
+Authorization: Bearer {{token}}
+
+### [Categories - Get By Id Found] جلب تصنيف موجود حسب المعرف (200 OK)
+GET {{host}}/api/categories/1
+Authorization: Bearer {{token}}
+
+### [Categories - Get By Id Not Found] جلب تصنيف غير موجود (404 Not Found)
+GET {{host}}/api/categories/999999
+Authorization: Bearer {{token}}
+
+### [Categories - Create Success] إنشاء تصنيف جديد (201 Created)
+POST {{host}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Home Appliances",
+  "description": "Everyday kitchen and home items"
+}
+
+### [Categories - Create Invalid] إنشاء تصنيف ببيانات غير صالحة مثل اسم فارغ (400 Bad Request)
+POST {{host}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "",
+  "description": "Invalid name test"
+}
+
+### [Categories - Update Success] تعديل بيانات تصنيف موجود (200 OK أو 204 No Content)
+PUT {{host}}/api/categories/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Electronics Updated",
+  "description": "Updated category description"
+}
+
+### [Categories - Delete Success] حذف تصنيف غير مرتبط بمنتجات (204 No Content)
+DELETE {{host}}/api/categories/2
+Authorization: Bearer {{token}}
+
+### [Categories - Delete Not Found] محاولة حذف تصنيف غير موجود (404 Not Found)
+DELETE {{host}}/api/categories/999999
+Authorization: Bearer {{token}}
+
+### =====================================================================
+# 3. PRODUCTS (/api/products)
+# إدارة المنتجات، الأسعار، والمخزون المتاح
+# =====================================================================
+
+### [Products - Get All] جلب جميع المنتجات (200 OK)
+GET {{host}}/api/products
+Authorization: Bearer {{token}}
+
+### [Products - Get By Id Found] جلب منتج موجود لمراقبة StockQuantity والسعر (200 OK)
+GET {{host}}/api/products/1
+Authorization: Bearer {{token}}
+
+### [Products - Get By Id Not Found] جلب منتج غير موجود (404 Not Found)
+GET {{host}}/api/products/999999
+Authorization: Bearer {{token}}
+
+### [Products - Create Success] إنشاء منتج جديد مرتبط بتصنيف صالح (201 Created)
+POST {{host}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "categoryId": 1,
+  "name": "Wireless Mouse",
+  "sku": "WM-1001",
+  "unitPrice": 25.00,
+  "stockQuantity": 20,
+  "isActive": true
+}
+
+### [Products - Create Missing Category] إنشاء منتج بتصنيف غير موجود (404 Not Found أو 400 Bad Request)
+POST {{host}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "categoryId": 999999,
+  "name": "Orphan Product",
+  "sku": "ORP-999",
+  "unitPrice": 15.00,
+  "stockQuantity": 10,
+  "isActive": true
+}
+
+### [Products - Update Success] تحديث بيانات المنتج أو كمية المخزون (200 OK أو 204 No Content)
+PUT {{host}}/api/products/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "categoryId": 1,
+  "name": "Wireless Mouse Pro",
+  "sku": "WM-1001",
+  "unitPrice": 30.00,
+  "stockQuantity": 15,
+  "isActive": true
+}
+
+### [Products - Delete Success] حذف منتج (204 No Content)
+DELETE {{host}}/api/products/2
+Authorization: Bearer {{token}}
+
+### =====================================================================
+# 4. CUSTOMERS (/api/customers)
+# إدارة بيانات العملاء قبل أو أثناء إنشاء الطلبات
+# =====================================================================
+
+### [Customers - Get All] جلب جميع العملاء (200 OK)
+GET {{host}}/api/customers
+Authorization: Bearer {{token}}
+
+### [Customers - Get By Id Found] جلب عميل موجود (200 OK)
+GET {{host}}/api/customers/1
+Authorization: Bearer {{token}}
+
+### [Customers - Get By Id Not Found] جلب عميل غير موجود (404 Not Found)
+GET {{host}}/api/customers/999999
+Authorization: Bearer {{token}}
+
+### [Customers - Create Success] إضافة عميل جديد (201 Created)
+POST {{host}}/api/customers
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Jane Smith",
+  "email": "jane.smith@example.com",
+  "phone": "0790000000",
+  "city": "Amman"
+}
+
+### [Customers - Create Invalid Email] إنشاء عميل بصيغة بريد غير صحيحة (400 Bad Request)
+POST {{host}}/api/customers
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Invalid Email User",
+  "email": "not-an-email",
+  "phone": "0790000001",
+  "city": "Amman"
+}
+
+### [Customers - Update Success] تحديث بيانات عميل (200 OK أو 204 No Content)
+PUT {{host}}/api/customers/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Jane Smith",
+  "email": "jane.smith@example.com",
+  "phone": "0791112233",
+  "city": "Irbid"
+}
+
+### [Customers - Delete Success] حذف عميل (204 No Content)
+DELETE {{host}}/api/customers/2
+Authorization: Bearer {{token}}
+
+### =====================================================================
+# 5. ORDERS & STATUS WORKFLOW (/api/orders)
+# إنشاء الطلبات، خصم المخزون، تثبيت السعر، Rollback عند الفشل، وتحديث الحالة
+# =====================================================================
+
+### [Orders - Get All] جلب قائمة الطلبات (200 OK)
+GET {{host}}/api/orders
+Authorization: Bearer {{token}}
+
+### [Orders - Get By Id Found] جلب تفاصيل طلب وسجل حالاته OrderStatusHistory (200 OK)
+GET {{host}}/api/orders/1
+Authorization: Bearer {{token}}
+
+### [Orders - Get By Id Not Found] جلب طلب غير موجود (404 Not Found)
+GET {{host}}/api/orders/999999
+Authorization: Bearer {{token}}
+
+### [Orders - Create Success] إنشاء طلب صالح: يخصم المخزون، يثبت السعر، يحسب TotalAmount، ويسجل Pending (201 Created)
+POST {{host}}/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "shippingCity": "Amman",
+  "discountAmount": 5.00,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2
+    }
+  ]
+}
+
+### [Orders - Create Partial Failure / Rollback] منتج ثانٍ بكمية تفوق المخزون: يجب إلغاء Transaction وعدم خصم مخزون المنتج الأول (400 Bad Request)
+POST {{host}}/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "shippingCity": "Amman",
+  "discountAmount": 0,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 1
+    },
+    {
+      "productId": 1,
+      "quantity": 999999
+    }
+  ]
+}
+
+### [Orders - Create Missing Customer] إنشاء طلب لعميل غير موجود (404 Not Found)
+POST {{host}}/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "customerId": 999999,
+  "shippingCity": "Amman",
+  "discountAmount": 0,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 1
+    }
+  ]
+}
+
+### [Orders - Update Status Cancelled] إلغاء طلب وإرجاع الكميات إلى StockQuantity وتسجيل تغيير الحالة في History (200 OK)
+# غيّر {orderId} إلى رقم الطلب الذي أنشأته في طلب [Orders - Create Success]
+PATCH {{host}}/api/orders/1/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "newStatus": "Cancelled",
+  "notes": "Cancelled before fulfillment and restocked."
+}
+
+### [Orders - Update Status Delivered] نقل حالة الطلب إلى Delivered وتسجيلها في History (200 OK)
+PATCH {{host}}/api/orders/1/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "newStatus": "Delivered",
+  "notes": "Order delivered successfully."
+}

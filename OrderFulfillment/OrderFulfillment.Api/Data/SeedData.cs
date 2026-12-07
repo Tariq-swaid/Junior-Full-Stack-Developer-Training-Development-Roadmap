@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 using OrderFulfillment.Api.Data.Entities;
 
 namespace OrderFulfillment.Api.Data;
@@ -6,8 +7,28 @@ namespace OrderFulfillment.Api.Data;
 public static class SeedData
 {
     public static async Task InitializeAsync(AppDbContext context)
+    
     {
-        if (await context.Categories.AnyAsync())
+        if (!await context.Users.AnyAsync())
+        {
+            var hasher = new PasswordHasher<User>();
+
+            var adminUser = new User
+            {
+                FullName = "System Admin",
+                Email = "admin@example.com",
+                Role = "Admin",
+                IsActive = true,
+            };
+            adminUser.PasswordHash = hasher.HashPassword(adminUser, "Admin@123");
+
+            context.Users.Add(adminUser);
+            await context.SaveChangesAsync();
+        }
+
+
+
+            if (await context.Categories.AnyAsync())
             return;
 
         var electronics = new Category { Name = "Electronics" };
