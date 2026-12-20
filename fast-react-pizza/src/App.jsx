@@ -2,9 +2,11 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./features/ui/Home";
 import Menu, { Loader as menuloader } from "./features/menu/Menu";
 import Cart from "./features/cart/Cart";
-import Order from "./features/order/Order";
+import Order, { LoderOrder } from "./features/order/Order";
 import Error from "./features/ui/Error";
-import CreateOrder from "./features/order/CreateOrder";
+import CreateOrder, {
+  action as CreateOrderAction,
+} from "./features/order/CreateOrder";
 import AppLayout from "./features/ui/AppLayout";
 const router = createBrowserRouter([
   {
@@ -19,18 +21,22 @@ const router = createBrowserRouter([
         path: "/menu",
         element: <Menu />,
         loader: menuloader,
+        errorElement: <Error />,
       },
       {
         path: "/cart",
         element: <Cart />,
+        errorElement: <Error />,
       },
       {
         path: "/order/new",
         element: <CreateOrder />,
+        action: CreateOrderAction,
       },
       {
         path: "/order/:orderId",
         element: <Order />,
+        loader: LoderOrder,
       },
     ],
   },
