@@ -1,6 +1,6 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./features/ui/Home";
-import Menu from "./features/menu/Menu";
+import Menu, { Loader as menuloader } from "./features/menu/Menu";
 import Cart from "./features/cart/Cart";
 import Order from "./features/order/Order";
 import Error from "./features/ui/Error";
@@ -9,6 +9,7 @@ import AppLayout from "./features/ui/AppLayout";
 const router = createBrowserRouter([
   {
     element: <AppLayout />,
+    errorElement: <Error />,
     children: [
       {
         path: "/",
@@ -17,6 +18,7 @@ const router = createBrowserRouter([
       {
         path: "/menu",
         element: <Menu />,
+        loader: menuloader,
       },
       {
         path: "/cart",
@@ -29,10 +31,6 @@ const router = createBrowserRouter([
       {
         path: "/order/:orderId",
         element: <Order />,
-      },
-      {
-        path: "*",
-        element: <Error />,
       },
     ],
   },
