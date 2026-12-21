@@ -1,8 +1,8 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./features/ui/Home";
-import Menu, { Loader as menuloader } from "./features/menu/Menu";
+import Menu, { loader as menuloader } from "./features/menu/Menu";
 import Cart from "./features/cart/Cart";
-import Order, { LoderOrder } from "./features/order/Order";
+import Order, { loader as LoderOrder } from "./features/order/Order";
 import Error from "./features/ui/Error";
 import CreateOrder, {
   action as CreateOrderAction,

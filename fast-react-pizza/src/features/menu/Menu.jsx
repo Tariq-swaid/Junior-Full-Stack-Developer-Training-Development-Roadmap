@@ -1,21 +1,20 @@
-import { getMenu } from "../../services/apiRestaurant";
 import { useLoaderData } from "react-router-dom";
-import Menuitem from "./Menuitem";
+import { getMenu } from "../../services/apiRestaurant";
+import MenuItem from "./MenuItem";
+
 function Menu() {
   const menu = useLoaderData();
-  console.log(menu);
+
   return (
-    <ul>
-      {menu.map((item) => (
-        <li key={item.id}>
-          <Menuitem pizza={item} />
-        </li>
+    <ul className="divide-y divide-stone-200 px-2">
+      {menu.map((pizza) => (
+        <MenuItem pizza={pizza} key={pizza.id} />
       ))}
     </ul>
   );
 }
 
-export async function Loader() {
+export async function loader() {
   const menu = await getMenu();
   return menu;
 }
