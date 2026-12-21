@@ -2,8 +2,7 @@
 
 This repository documents the completion of my **React** learning roadmap and showcases its practical implementation in a working web application.
 
-* **Live Demo:** [YOUR_LIVE_DEMO_LINK](https://YOUR_LIVE_DEMO_LINK)
-* **GitHub Repository:** [YOUR_GITHUB_REPO_LINK](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME)
+* **Live Demo:** https://polite-crumble-546da4.netlify.app/
 
 ---
 
