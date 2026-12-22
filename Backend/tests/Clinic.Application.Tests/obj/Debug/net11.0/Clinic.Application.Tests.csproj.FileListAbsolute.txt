@@ -102,3 +102,8 @@ C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.
 C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\obj\Debug\net11.0\Clinic.Application.Tests.pdb
 C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\obj\Debug\net11.0\Clinic.Application.Tests.genruntimeconfig.cache
 C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\obj\Debug\net11.0\ref\Clinic.Application.Tests.dll
+C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\bin\Debug\net11.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\bin\Debug\net11.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\bin\Debug\net11.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\bin\Debug\net11.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Tareqswayyed\Desktop\Dental Clinic Booking System\Backend\tests\Clinic.Application.Tests\bin\Debug\net11.0\Microsoft.Extensions.Logging.dll

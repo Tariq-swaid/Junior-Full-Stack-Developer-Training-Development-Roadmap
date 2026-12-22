@@ -1,8 +1,29 @@
 {
   "version": 2,
-  "dgSpecHash": "FwMoUwalrqg=",
+  "dgSpecHash": "UdgnzcnNcDY=",
   "success": true,
   "projectFilePath": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Clinic.Application.csproj",
-  "expectedPackageFiles": [],
-  "logs": []
+  "expectedPackageFiles": [
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.entityframeworkcore\\11.0.1\\microsoft.entityframeworkcore.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\11.0.1\\microsoft.entityframeworkcore.abstractions.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\11.0.1\\microsoft.entityframeworkcore.analyzers.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.1\\microsoft.extensions.caching.memory.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.1\\microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.1\\microsoft.extensions.dependencyinjection.abstractions.11.0.1.nupkg.sha512",
+    "C:\\Users\\Tareqswayyed\\.nuget\\packages\\microsoft.extensions.logging\\11.0.1\\microsoft.extensions.logging.11.0.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.DependencyInjection.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "projectPath": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Clinic.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Clinic.Application.csproj",
+      "libraryId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
 }

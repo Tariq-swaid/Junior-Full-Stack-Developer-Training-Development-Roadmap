@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Clinic.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16412c2875d8fd6386104fd19ec543985df808d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdbb9f7ff4821f603eb0e5b9fe21a48da35597e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Clinic.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Clinic.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
