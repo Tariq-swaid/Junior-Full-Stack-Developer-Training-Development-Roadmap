@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\availability\\slotcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\availability\\slotcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.api\\extensions\\apiserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|solutionrelative:src\\clinic.api\\extensions\\apiserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\availability\\slotmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\availability\\slotmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|solutionrelative:src\\clinic.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,28 +23,28 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SlotModels.cs",
-              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotModels.cs",
-              "RelativeDocumentMoniker": "src\\Clinic.Application\\Availability\\SlotModels.cs",
-              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotModels.cs",
-              "RelativeToolTip": "src\\Clinic.Application\\Availability\\SlotModels.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Program.cs",
+              "RelativeToolTip": "src\\Clinic.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:22:33.378Z",
+              "WhenOpened": "2026-12-26T19:15:17.345Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "SlotCalculator.cs",
-              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotCalculator.cs",
-              "RelativeDocumentMoniker": "src\\Clinic.Application\\Availability\\SlotCalculator.cs",
-              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotCalculator.cs",
-              "RelativeToolTip": "src\\Clinic.Application\\Availability\\SlotCalculator.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwDQAAAAFAAAAAAAAAA==",
+              "Title": "ApiServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
+              "RelativeToolTip": "src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwE8AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:21:34.628Z",
+              "WhenOpened": "2026-12-26T19:09:08.329Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
