@@ -3,6 +3,53 @@
   "WorkspaceRootPath": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.api\\clinic.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|solutionrelative:src\\clinic.api\\clinic.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|Dental Clinic Booking System (C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System){5ABFD098-B285-4152-B1FC-617CF527C1E1}|C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|Dental Clinic Booking System (C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System){5ABFD098-B285-4152-B1FC-617CF527C1E1}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|Dental Clinic Booking System (C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System){5ABFD098-B285-4152-B1FC-617CF527C1E1}|C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\admin\\timeoffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\admin\\timeoffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\availability\\slotcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\availability\\slotcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\appointments\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\appointments\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\admin\\rescheduleflagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\admin\\rescheduleflagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\admin\\irescheduleflagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\admin\\irescheduleflagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.domain\\rules\\appointmentstatusrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|solutionrelative:src\\clinic.domain\\rules\\appointmentstatusrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.domain\\enums\\roletype .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|solutionrelative:src\\clinic.domain\\enums\\roletype .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.domain\\enums\\appointmentstatus .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DE80F92-7044-33ED-5567-C74F416322B2}|src\\Clinic.Domain\\Clinic.Domain.csproj|solutionrelative:src\\clinic.domain\\enums\\appointmentstatus .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.application\\appointments\\whatsapplinkbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B3969B4-C40E-EB85-9317-E8C998452E9E}|src\\Clinic.Application\\Clinic.Application.csproj|solutionrelative:src\\clinic.application\\appointments\\whatsapplinkbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|c:\\users\\tareqswayyed\\desktop\\dental clinic booking system\\backend\\src\\clinic.api\\extensions\\apiserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{66B52BCB-78CD-EFBE-68FD-C65ECC309E1C}|src\\Clinic.Api\\Clinic.Api.csproj|solutionrelative:src\\clinic.api\\extensions\\apiserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -18,11 +65,179 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Clinic.Api.http",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Clinic.Api.http",
+              "RelativeDocumentMoniker": "src\\Clinic.Api\\Clinic.Api.http",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Clinic.Api.http",
+              "RelativeToolTip": "src\\Clinic.Api\\Clinic.Api.http",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCgAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-27T08:06:56.372Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-27T08:06:21.888Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\README.md",
+              "RelativeDocumentMoniker": "..\\README.md",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\README.md",
+              "RelativeToolTip": "..\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-27T08:06:08.736Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TimeOffService.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\TimeOffService.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Admin\\TimeOffService.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\TimeOffService.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Admin\\TimeOffService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T08:03:54.747Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SlotCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotCalculator.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Availability\\SlotCalculator.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Availability\\SlotCalculator.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Availability\\SlotCalculator.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T08:03:05.986Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Appointments\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Appointments\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Appointments\\AppointmentService.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Appointments\\AppointmentService.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T08:01:42.585Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RescheduleFlagService.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\RescheduleFlagService.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Admin\\RescheduleFlagService.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\RescheduleFlagService.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Admin\\RescheduleFlagService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:59:13.161Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRescheduleFlagService.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\IRescheduleFlagService.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Admin\\IRescheduleFlagService.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Admin\\IRescheduleFlagService.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Admin\\IRescheduleFlagService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:59:07.599Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppointmentStatusRules.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Rules\\AppointmentStatusRules.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Domain\\Rules\\AppointmentStatusRules.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Rules\\AppointmentStatusRules.cs",
+              "RelativeToolTip": "src\\Clinic.Domain\\Rules\\AppointmentStatusRules.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:58:48.223Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleType .cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Enums\\RoleType .cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Domain\\Enums\\RoleType .cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Enums\\RoleType .cs",
+              "RelativeToolTip": "src\\Clinic.Domain\\Enums\\RoleType .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:49:16.361Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppointmentStatus .cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Enums\\AppointmentStatus .cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Domain\\Enums\\AppointmentStatus .cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Domain\\Enums\\AppointmentStatus .cs",
+              "RelativeToolTip": "src\\Clinic.Domain\\Enums\\AppointmentStatus .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:48:43.335Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WhatsAppLinkBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Appointments\\WhatsAppLinkBuilder.cs",
+              "RelativeDocumentMoniker": "src\\Clinic.Application\\Appointments\\WhatsAppLinkBuilder.cs",
+              "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Application\\Appointments\\WhatsAppLinkBuilder.cs",
+              "RelativeToolTip": "src\\Clinic.Application\\Appointments\\WhatsAppLinkBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T07:44:14.629Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Program.cs",
               "RelativeDocumentMoniker": "src\\Clinic.Api\\Program.cs",
@@ -31,18 +246,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T19:15:17.345Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 12,
               "Title": "ApiServiceExtensions.cs",
               "DocumentMoniker": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
               "RelativeDocumentMoniker": "src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
               "ToolTip": "C:\\Users\\Tareqswayyed\\Desktop\\Dental Clinic Booking System\\Backend\\src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
               "RelativeToolTip": "src\\Clinic.Api\\Extensions\\ApiServiceExtensions.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAUwE8AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAUwE8AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T19:09:08.329Z",
               "EditorCaption": "",
