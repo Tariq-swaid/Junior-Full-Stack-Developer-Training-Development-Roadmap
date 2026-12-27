@@ -1,0 +1,37 @@
+export const ENDPOINTS = Object.freeze({
+  auth: {
+    login: "/api/auth/login",
+    me: "/api/auth/me",
+  },
+  public: {
+    services: "/api/public/services",
+    doctors: "/api/public/doctors",
+    calendar: "/api/public/availability/calendar",
+    slots: "/api/public/availability/slots",
+    appointments: "/api/public/appointments",
+    appointmentByToken: (token) => `/api/public/appointments/${token}`,
+    cancelAppointment: (token) => `/api/public/appointments/${token}/cancel`,
+  },
+  staff: {
+    appointments: "/api/staff/appointments",
+    searchAppointments: "/api/staff/appointments/search",
+    needsReschedule: "/api/staff/appointments/needs-reschedule",
+    appointmentStatus: (id) => `/api/staff/appointments/${id}/status`,
+    patientVisits: (patientId) => `/api/staff/patients/${patientId}/visits`,
+  },
+  admin: {
+    services: "/api/admin/services",
+    serviceById: (id) => `/api/admin/services/${id}`,
+    serviceActive: (id) => `/api/admin/services/${id}/active`,
+    doctors: "/api/admin/doctors",
+    doctorById: (id) => `/api/admin/doctors/${id}`,
+    doctorActive: (id) => `/api/admin/doctors/${id}/active`,
+    doctorServices: (id) => `/api/admin/doctors/${id}/services`,
+    doctorSchedule: (id) => `/api/admin/doctors/${id}/schedule`,
+    staff: "/api/admin/staff",
+    staffActive: (id) => `/api/admin/staff/${id}/active`,
+    settings: "/api/admin/settings",
+    timeOff: "/api/admin/time-off",
+    timeOffById: (id) => `/api/admin/time-off/${id}`,
+  },
+});

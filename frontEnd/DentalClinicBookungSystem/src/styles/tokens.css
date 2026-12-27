@@ -1,0 +1,74 @@
+:root {
+  /* Brand & Surfaces */
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
+  --color-primary-soft: #f0fdfa;
+  --color-accent: #0284c7;
+
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-border: #e2e8f0;
+
+  /* Typography */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-inverse: #ffffff;
+
+  --font-ar: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --font-en: "Inter", system-ui, sans-serif;
+  --font-sans: var(--font-en);
+
+  /* Radii & Shadows */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.07);
+
+  /* Layout */
+  --sidebar-width: 17rem;
+  --topbar-height: 4rem;
+
+  /* Semantic Status */
+  --status-pending-bg: #fef3c7;
+  --status-pending-fg: #92400e;
+  --status-confirmed-bg: #e0f2fe;
+  --status-confirmed-fg: #075985;
+  --status-checkedin-bg: #ede9fe;
+  --status-checkedin-fg: #5b21b6;
+  --status-completed-bg: #dcfce7;
+  --status-completed-fg: #166534;
+  --status-cancelled-bg: #fee2e2;
+  --status-cancelled-fg: #991b1b;
+  --status-noshow-bg: #ffedd5;
+  --status-noshow-fg: #9a3412;
+  --status-expired-bg: #e2e8f0;
+  --status-expired-fg: #334155;
+  --status-reschedule-bg: #fce7f3;
+  --status-reschedule-fg: #9d174d;
+}
+
+html[lang="ar"] {
+  --font-sans: var(--font-ar);
+}
+
+html[lang="en"] {
+  --font-sans: var(--font-en);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Force Latin digits for phones, codes, and times when desired */
+.latin-nums {
+  font-variant-numeric: lining-nums;
+  unicode-bidi: isolate;
+}

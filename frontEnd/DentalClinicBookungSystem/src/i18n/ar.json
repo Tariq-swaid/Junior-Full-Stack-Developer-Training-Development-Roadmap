@@ -1,0 +1,52 @@
+{
+  "appName": "عيادة الأسنان",
+  "nav": {
+    "booking": "حجز موعد",
+    "dashboard": "لوحة التحكم",
+    "appointments": "مواعيد اليوم",
+    "search": "بحث المواعيد",
+    "needsReschedule": "تحتاج إعادة جدولة",
+    "myAppointments": "مواعيدي",
+    "services": "الخدمات",
+    "doctors": "الأطباء",
+    "timeOff": "الإجازات والإغلاق",
+    "staff": "الموظفون",
+    "settings": "إعدادات العيادة",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج"
+  },
+  "roles": {
+    "admin": "مدير النظام",
+    "receptionist": "موظف استقبال",
+    "doctor": "طبيب",
+    "unknown": "مستخدم"
+  },
+  "status": {
+    "pending": "قيد الانتظار",
+    "confirmed": "مؤكد",
+    "checkedIn": "حضر للعيادة",
+    "completed": "مكتمل",
+    "cancelled": "ملغي",
+    "noShow": "لم يحضر",
+    "expired": "منتهي الصلاحية",
+    "needsReschedule": "يحتاج إعادة جدولة"
+  },
+  "actions": {
+    "retry": "إعادة المحاولة",
+    "goHome": "العودة للرئيسية",
+    "switchLang": "English"
+  },
+  "loading": {
+    "page": "جاري التحميل..."
+  },
+  "errors": {
+    "generic": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "forbidden": "ليس لديك صلاحية للوصول إلى هذه الصفحة.",
+    "notFound": "الصفحة المطلوبة غير موجودة.",
+    "sessionExpired": "انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى.",
+    "codes": {
+      "Appointment.SlotTaken": "هذا الموعد لم يعد متاحاً، يرجى اختيار وقت آخر.",
+      "Auth.Unauthorized": "يرجى تسجيل الدخول للمتابعة."
+    }
+  }
+}

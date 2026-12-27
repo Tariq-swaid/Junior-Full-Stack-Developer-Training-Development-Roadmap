@@ -1,0 +1,52 @@
+{
+  "appName": "Dental Clinic",
+  "nav": {
+    "booking": "Book Appointment",
+    "dashboard": "Dashboard",
+    "appointments": "Today's Appointments",
+    "search": "Search Appointments",
+    "needsReschedule": "Needs Reschedule",
+    "myAppointments": "My Appointments",
+    "services": "Services",
+    "doctors": "Doctors",
+    "timeOff": "Time Off & Closures",
+    "staff": "Staff",
+    "settings": "Clinic Settings",
+    "login": "Sign In",
+    "logout": "Sign Out"
+  },
+  "roles": {
+    "admin": "Admin",
+    "receptionist": "Receptionist",
+    "doctor": "Doctor",
+    "unknown": "User"
+  },
+  "status": {
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "checkedIn": "Checked In",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "noShow": "No Show",
+    "expired": "Expired",
+    "needsReschedule": "Needs Reschedule"
+  },
+  "actions": {
+    "retry": "Retry",
+    "goHome": "Go Home",
+    "switchLang": "العربية"
+  },
+  "loading": {
+    "page": "Loading..."
+  },
+  "errors": {
+    "generic": "An unexpected error occurred. Please try again.",
+    "forbidden": "You do not have permission to access this page.",
+    "notFound": "The requested page was not found.",
+    "sessionExpired": "Your session has expired. Please sign in again.",
+    "codes": {
+      "Appointment.SlotTaken": "This time slot is no longer available. Please pick another.",
+      "Auth.Unauthorized": "Please sign in to continue."
+    }
+  }
+}
