@@ -11,7 +11,14 @@ import { AppShell } from "./app/AppShell";
 import { ProtectedRoute } from "./app/ProtectedRoute";
 import { ErrorPage } from "./pages/ErrorPage";
 import { ROLE_TYPE } from "./config/enums";
-import { Phase1TestPage } from "./pages/Phase1TestPage";
+import { BookingPage } from "./features/publicBooking/BookingPage";
+import { AppointmentDetailsPage } from "./features/publicBooking/AppointmentDetailsPage";
+import { LoginPage } from "./features/auth/LoginPage";
+import { StaffAppointmentsPage } from "./features/staff/StaffAppointmentsPage";
+import { StaffSearchPage } from "./features/staff/StaffSearchPage";
+import { NeedsReschedulePage } from "./features/staff/NeedsReschedulePage";
+import { AdminConsolePage } from "./features/admin/AdminConsolePage";
+
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
@@ -24,12 +31,6 @@ const queryClient = new QueryClient({
   },
 });
 
-const Placeholder = ({ title }) => (
-  <div className="rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-6">
-    <h1 className="text-lg font-bold text-[var(--color-text)]">{title}</h1>
-  </div>
-);
-
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <ErrorBoundary>
@@ -39,21 +40,13 @@ createRoot(document.getElementById("root")).render(
             <BrowserRouter>
               <Routes>
                 <Route element={<AppShell />}>
-                  <Route
-                    index
-                    element={<Placeholder title="Public Booking (Phase 2)" />}
-                  />
+                  <Route index element={<BookingPage />} />
                   <Route
                     path="appointments/:token"
-                    element={
-                      <Placeholder title="Appointment Details (Phase 2)" />
-                    }
+                    element={<AppointmentDetailsPage />}
                   />
-                  <Route
-                    path="login"
-                    element={<Placeholder title="Login (Phase 3)" />}
-                  />
-                  <Route path="test" element={<Phase1TestPage />} />
+
+                  <Route path="login" element={<LoginPage />} />
                   <Route
                     path="staff/appointments"
                     element={
@@ -64,7 +57,7 @@ createRoot(document.getElementById("root")).render(
                           ROLE_TYPE.Doctor,
                         ]}
                       >
-                        <Placeholder title="Staff Appointments (Phase 3/4)" />
+                        <StaffAppointmentsPage />
                       </ProtectedRoute>
                     }
                   />
@@ -74,7 +67,7 @@ createRoot(document.getElementById("root")).render(
                       <ProtectedRoute
                         allowedRoles={[ROLE_TYPE.Admin, ROLE_TYPE.Receptionist]}
                       >
-                        <Placeholder title="Search (Phase 3)" />
+                        <StaffSearchPage />
                       </ProtectedRoute>
                     }
                   />
@@ -84,7 +77,7 @@ createRoot(document.getElementById("root")).render(
                       <ProtectedRoute
                         allowedRoles={[ROLE_TYPE.Admin, ROLE_TYPE.Receptionist]}
                       >
-                        <Placeholder title="Needs Reschedule (Phase 3)" />
+                        <NeedsReschedulePage />
                       </ProtectedRoute>
                     }
                   />
@@ -92,7 +85,7 @@ createRoot(document.getElementById("root")).render(
                     path="admin/*"
                     element={
                       <ProtectedRoute allowedRoles={[ROLE_TYPE.Admin]}>
-                        <Placeholder title="Admin Console (Phase 5)" />
+                        <AdminConsolePage />
                       </ProtectedRoute>
                     }
                   />

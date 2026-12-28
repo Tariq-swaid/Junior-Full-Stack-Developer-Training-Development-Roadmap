@@ -119,7 +119,7 @@ POST {{host}}/api/admin/doctors
 Authorization: Bearer {{adminJwt}}
 Content-Type: application/json
 
-{ "fullName": "Dr. Nour Khalil", "email": "nour@clinic.local", "password": "Clinic@123", "specialty": "Pediatric Dentistry", "bio": null, "serviceIds": [1, 2] }
+{ "fullName": "Dr. Nour Khalil", "email": "nours@clinic.local", "password": "Clinic@123", "specialty": "Pediatric Dentistry", "bio": null, "serviceIds": [1, 2] }
 
 ###
 PUT {{host}}/api/admin/doctors/1/services
@@ -147,7 +147,7 @@ POST {{host}}/api/admin/time-off
 Authorization: Bearer {{adminJwt}}
 Content-Type: application/json
 
-{ "doctorId": 1, "startDateTime": "2027-01-10T00:00:00", "endDateTime": "2027-01-11T00:00:00", "reason": "Conference" }
+{ "doctorId": 1, "startDateTime": "2027-01-1T00:00:00", "endDateTime": "2027-01-1T00:00:00", "reason": "Conference" }
 
 ### Whole clinic closed (doctorId null)
 POST {{host}}/api/admin/time-off
