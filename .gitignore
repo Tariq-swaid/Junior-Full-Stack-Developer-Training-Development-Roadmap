@@ -1,14 +1,14 @@
 # Visual Studio / .NET / Rider
-.vs/
+**/.vs/
 .vscode/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
 *.slnx.docstates
-[Bb]in/
-[Oo]bj/
-TestResults/
+**/[Bb]in/
+**/[Oo]bj/
+**/TestResults/
 *.nupkg
 *.snupkg
 *.dbmdl
@@ -16,13 +16,12 @@ TestResults/
 *.pfx
 *.publishsettings
 *.pubxml
-*.vscode/
-publish/
+**/publish/
 
 # Node / React / Vite
-node_modules/
-dist/
-dist-ssr/
+**/node_modules/
+**/dist/
+**/dist-ssr/
 *.local
 *.log
 npm-debug.log*
