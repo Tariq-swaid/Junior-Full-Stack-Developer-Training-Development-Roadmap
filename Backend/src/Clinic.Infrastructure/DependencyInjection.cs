@@ -2,6 +2,7 @@
 using Clinic.Infrastructure.BackgroundJobs;
 using Clinic.Infrastructure.Identity;
 using Clinic.Infrastructure.Persistence;
+using Clinic.Infrastructure.Persistence.Procedures;
 using Clinic.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -29,6 +30,7 @@ public static class DependencyInjection
 
         services.AddSingleton<IClock, SystemClock>();
         services.AddHostedService<ExpirePendingAppointmentsJob>();
+        services.AddScoped<IDoctorReportQueryService, ClinicStoredProcedures>();
 
         return services;
     }
