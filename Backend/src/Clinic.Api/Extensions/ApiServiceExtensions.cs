@@ -1,7 +1,8 @@
 ﻿using System.Text.Json.Serialization;
 using System.Threading.RateLimiting;
 using Clinic.Api.Middleware;
-using Microsoft.OpenApi; 
+using Microsoft.OpenApi; // OpenAPI.NET v3 types used by .NET 11 OpenApi
+
 namespace Clinic.Api.Extensions;
 
 public static class ApiServiceExtensions
